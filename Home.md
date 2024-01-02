@@ -6,8 +6,8 @@ This pages lists the documents related to OpenROADM white-papers and Optical spe
 This sections lists the optical specification documents for OpenROADM MSA.
 
 ### Last released:
-* OpenROADM MSA optical specifications (v6.0): [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/Msa_specification_ver6.x_update_proposal_12052023.xlsx)
-* W-port Digital Specification (v6.0): [PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/OpenROADM_MSA%206.0%20W-Port%20Digital%20Specification_Rev_1.0.0.pdf)
+* OpenROADM MSA optical specifications (v6.0): [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/Msa_specification_ver6.x_update_proposal_12052023.xlsx)
+* W-port Digital Specification (v6.0): [PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/OpenROADM_MSA%206.0%20W-Port%20Digital%20Specification_Rev_1.0.0.pdf)
 
 ## White-paper documents:
 This section lists the white papers related to the OpenROADM models (Device, Network and Service). Older version of released white papers can also be downloaded here. 
