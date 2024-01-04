@@ -9,7 +9,7 @@ This pages lists the documents related to OpenROADM white-papers and Optical spe
 This sections lists the optical specification documents for OpenROADM MSA.
 
 ### Last released:
-* OpenROADM MSA optical specifications (v6.0): [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/Msa_specification_ver6.x_update_proposal_12052023.xlsx)
+* OpenROADM MSA optical specifications (v6.0): **Will be updated soon**
 * W-port Digital Specification (v6.0): [PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/OpenROADM_MSA%206.0%20W-Port%20Digital%20Specification_Rev_1.0.0.pdf)
 * Test vectors can be downloaded from here: [W-Port_6.0_Test_Vectors](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/ps_ofec_test_vectors_v3.zip). Link in the above [PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/OpenROADM_MSA%206.0%20W-Port%20Digital%20Specification_Rev_1.0.0.pdf) document needs to be updated.
 
