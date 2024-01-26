@@ -10,7 +10,7 @@ This sections lists the optical specification documents for OpenROADM MSA.
 
 ### Last released:
 * OpenROADM MSA optical specifications (v6.0): [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/20231207_open-roadm_msa_specification_ver6.0.xlsx) 
-* TX OSNR Calculator: [XLSX](TX%20OSNR%20Calculator_v1.2%20-%2001-05-2023.xlsx)
+* TX OSNR Calculator: [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/Nokia%20TX%20OSNR%20Calculator_v1.2%20-%2001-05-2023.xlsx)
 * W-port Digital Specification (v6.0): [PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/OpenROADM_MSA%206.0%20W-Port%20Digital%20Specification_Rev_1.0.1.pdf)
 
 ## White-paper documents:
