@@ -9,7 +9,8 @@ This pages lists the documents related to OpenROADM white-papers and Optical spe
 This sections lists the optical specification documents for OpenROADM MSA.
 
 ### Last released:
-* OpenROADM MSA optical specifications (v6.0): [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/20231207_open-roadm_msa_specification_ver6.0.xlsx) 
+* OpenROADM MSA optical specifications (v7.0), updated April 17 2024 : [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/20240307_open-roadm_msa_specification_ver7.0.xlsx)
+
 * TX OSNR Calculator: [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/Nokia%20TX%20OSNR%20Calculator_v1.2%20-%2001-05-2023.xlsx)
 * W-port Digital Specification (v6.0): [PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/OpenROADM_MSA%206.0%20W-Port%20Digital%20Specification_Rev_1.0.1.pdf)
 
@@ -17,13 +18,16 @@ This sections lists the optical specification documents for OpenROADM MSA.
 This section lists the white papers related to the OpenROADM models (Device, Network and Service). Older version of released white papers can also be downloaded here. 
 
 ### Last released:
+* OpenROADM **Device** (13.1 MSA) models: 
+[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/OpenROADM_MSA_Device_Model_WP_13.1.pdf)
+* OpenROADM **Network** (13.1 MSA) models: 
+[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/OpenROADM_MSA_Network_Model_WP_13.1.pdf)
+* OpenROADM **Service** (13.1 MSA) models: 
+[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/OpenROADM_MSA_Service_Model_WP_13.1.pdf)
 
-* OpenROADM **Device** (7.1 MSA) models: 
-[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/11981377/open-roadm-msa-release-7-device-white-paper-v1.2.pdf)
-* OpenROADM **Network** (7.1 MSA) models: 
-[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/11981383/open-roadm-network-model-whitepaper-v7.1-v2.1-published-.pdf)
 
 ### Optical specifications (older versions):
+* OpenROADM MSA optical specifications (v6.0): [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/20231207_open-roadm_msa_specification_ver6.0.xlsx) 
 * OpenROADM MSA optical specifications (v5.1): 
 [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/11981640/20220814_open-roadm_msa_specification_ver5.1.xlsx)
 * W-port Digital Specification (v5.0): 
@@ -50,6 +54,10 @@ This section lists the white papers related to the OpenROADM models (Device, Net
 [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/11981773/20160321-Open-ROADM-MSA-specification-ver-1-01.xlsx)
 
 ### White-papers (older versions):
+* OpenROADM **Device** (7.1 MSA) models: 
+[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/11981377/open-roadm-msa-release-7-device-white-paper-v1.2.pdf)
+* OpenROADM **Network** (7.1 MSA) models: 
+[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/11981383/open-roadm-network-model-whitepaper-v7.1-v2.1-published-.pdf)
 * General OpenROADM MSA white-paper (2.2.1): 
 [PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/11981447/Open-ROADM-whitepaper-v2_2.pdf)
 * General OpenROADM MSA white-paper (1.2.1): [PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/11981581/Open-ROADM-whitepaper-v1-0.pdf)
