@@ -19,11 +19,11 @@ This section lists the white papers related to the OpenROADM models (Device, Net
 
 ### Last released:
 * OpenROADM **Device** (13.1 MSA) models: 
-[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/OpenROADM_MSA_Device_Model_WP_13.1.pdf)
+[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/OpenROADM_MSA_Device_Model_WP_13.1.pdf)
 * OpenROADM **Network** (13.1 MSA) models: 
-[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/OpenROADM_MSA_Network_Model_WP_13.1.pdf)
+[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/OpenROADM_MSA_Network_Model_WP_13.1.pdf)
 * OpenROADM **Service** (13.1 MSA) models: 
-[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/files/OpenROADM_MSA_Service_Model_WP_13.1.pdf)
+[PDF](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/OpenROADM_MSA_Service_Model_WP_13.1.pdf)
 
 
 ### Optical specifications (older versions):
