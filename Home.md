@@ -32,7 +32,7 @@ This section lists the white papers related to the OpenROADM models (Device, Net
 
 
 ### Optical specifications (older versions):
-* OpenROADM MSA optical specifications (v8.0), updated March 21 2024 : 
+* OpenROADM MSA optical specifications (v8.0), updated March 21 2025 : 
 [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/20250221_open-roadm_msa_specification_ver8.0.xlsx)
 * OpenROADM MSA optical specifications (v7.0), updated April 17 2024 : 
 [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/20240307_open-roadm_msa_specification_ver7.0.xlsx)
