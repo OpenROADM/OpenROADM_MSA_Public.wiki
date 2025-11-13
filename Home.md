@@ -9,8 +9,8 @@ This pages lists the documents related to OpenROADM white-papers and Optical spe
 This sections lists the optical specification documents for OpenROADM MSA.
 
 ### Last released:
-* OpenROADM MSA optical specifications (v8.0.1) April 2025: 
-[XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/20250327_open-roadm_msa_specification_ver8.0.1.xlsx)
+* OpenROADM MSA optical specifications (v9.0.0) November 2025: 
+[XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/20251106_open-roadm_msa_specification_ver9.0.xlsx)
 
 * TX OSNR Calculator: 
 [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/Nokia%20TX%20OSNR%20Calculator_v1.2%20-%2001-05-2023.xlsx)
@@ -32,6 +32,8 @@ This section lists the white papers related to the OpenROADM models (Device, Net
 
 
 ### Optical specifications (older versions):
+* OpenROADM MSA optical specifications (v8.0.1) April 2025: 
+[XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/20250327_open-roadm_msa_specification_ver8.0.1.xlsx)
 * OpenROADM MSA optical specifications (v8.0), updated March 21 2025 : 
 [XLSX](https://github.com/OpenROADM/OpenROADM_MSA_Public/wiki/files/20250221_open-roadm_msa_specification_ver8.0.xlsx)
 * OpenROADM MSA optical specifications (v7.0), updated April 17 2024 : 
